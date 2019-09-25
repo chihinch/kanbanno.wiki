@@ -3,7 +3,7 @@
 ## Table of Contents
 * [users](#users)
 * [boards](#boards)
-* [board_memberships](#board_memberships)
+* [board_memberships](#board_memberships-joins-table)
 * [lists](#lists)
 * [cards](#cards)
 * [comments](#comments)
