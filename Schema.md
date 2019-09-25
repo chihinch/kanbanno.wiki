@@ -1,14 +1,14 @@
 # Schema
 
 ## Table of Contents
-* [users](/#users)
-* [boards](https://github.com/chihinch/kanbanno/wiki/Schema/#boards)
-* [board_memberships](https://github.com/chihinch/kanbanno/wiki/Schema/#board_memberships)
-* [lists](https://github.com/chihinch/kanbanno/wiki/Schema/#lists)
-* [cards](https://github.com/chihinch/kanbanno/wiki/Schema/#cards)
-* [comments](https://github.com/chihinch/kanbanno/wiki/Schema/#comments)
-* [due_dates](https://github.com/chihinch/kanbanno/wiki/Schema/#due_dates)
-* [labels](https://github.com/chihinch/kanbanno/wiki/Schema/#labels)
+* [users](#users)
+* [boards](#boards)
+* [board_memberships](#board_memberships)
+* [lists](#lists)
+* [cards](#cards)
+* [comments](#comments)
+* [due_dates](#due_dates)
+* [labels](#labels)
 
 ***
 
