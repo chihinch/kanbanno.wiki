@@ -1,7 +1,7 @@
 # Schema
 
 ## Table of Contents
-* [users][https://github.com/chihinch/kanbanno/wiki/Schema/#users]
+* [users](/#users)
 * [boards](https://github.com/chihinch/kanbanno/wiki/Schema/#boards)
 * [board_memberships](https://github.com/chihinch/kanbanno/wiki/Schema/#board_memberships)
 * [lists](https://github.com/chihinch/kanbanno/wiki/Schema/#lists)
