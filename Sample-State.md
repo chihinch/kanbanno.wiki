@@ -10,7 +10,7 @@
         title: 'Assist the Cook',
         activeState: true
       }
-    }
+    },
     lists: {
       1: {
         id: 1,
@@ -38,7 +38,7 @@
         position: 1
         title: 'Obtain flour',
       },
-      1: {
+      2: {
         id: 2,
         listId: 2,
         position: 1
