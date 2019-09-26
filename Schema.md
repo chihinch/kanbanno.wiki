@@ -30,6 +30,7 @@
 | Column Name  | Data Type | Details                        |
 |--------------|-----------|--------------------------------|
 | id           | integer   | not null, primary key          |
+| title        | string    | not null
 | admin_id     | integer   | not null, indexed, foreign key |
 | active_state | boolean   | not null                       |
 | created_at   | datetime  | not null                       |
