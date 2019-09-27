@@ -22,6 +22,7 @@ These routes are defined in App:
 * `/:username/boards`
   * `BoardIndex`
     * `BoardIndexItem`
+  * `BoardForm`
 * `/boards/:title`
   * `ListIndex`
     * `ListIndexItem`
