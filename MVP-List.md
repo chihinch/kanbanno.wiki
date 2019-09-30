@@ -22,7 +22,7 @@ Kanbanno, a Trello clone, is an application that applies the kanban system of pr
 * Users can archive lists
 * Users can archive individual cards or all cards in a list
 * Users can move cards to other lists
-* Users can add labels to cards
+* Users can add labels to cards (BONUS)
 
 ### 5. Sharing Boards (Monday 7 Oct 2019, 1-2 Days)
 * Users can share their boards with other users via email or link (they will be board members)
