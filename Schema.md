@@ -7,7 +7,6 @@
 * [lists](#lists)
 * [cards](#cards)
 * [comments](#comments)
-* [due_dates](#due_dates)
 * [labels](#labels)
 
 ***
