@@ -32,4 +32,6 @@ These routes are defined in App:
   * `ListForm`
 * `/cards/:cardId`
   * `CardShow`
+    * `CardForm`
+    * `CommentForm`
 
