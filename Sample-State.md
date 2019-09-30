@@ -8,6 +8,8 @@
         id: 1,
         adminId: 2,
         title: 'Assist the Cook',
+        description: 'The cook forgot to bake a cake for the duke's birthday!'
+        member_ids: [2, 5],
         activeState: true
       }
     },
@@ -15,19 +17,22 @@
       1: {
         id: 1,
         boardId: 1,
-        position: 1
+        prevListId: null,
+        nextListId: 2,
         title: 'Todo',
       },
       2: {
         id: 2,
         boardId: 1,
-        position: 2
+        prevListId: 1,
+        nextListId: 3,
         title: 'Doing',
       },
       3: {
         id: 2,
         boardId: 1,
-        position: 3
+        prevListId: 2,
+        nextListId: null,
         title: 'Done',
       },
     },
@@ -35,13 +40,15 @@
       1: {
         id: 1,
         listId: 1,
-        position: 1
+        prevCardId: null,
+        nextCardId: null,
         title: 'Obtain flour',
       },
       2: {
         id: 2,
         listId: 2,
-        position: 1
+        prevCardId: null,
+        nextCardId: 3,
         title: 'Obtain egg',
       },
     }
