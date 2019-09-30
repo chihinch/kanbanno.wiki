@@ -16,7 +16,7 @@
 | Column Name     | Data Type | Details                   |
 |-----------------|-----------|---------------------------|
 | id              | integer   | not null, primary key     |
-| username        | string    | not null, indexed, unique |
+| name            | string    | not null, indexed, unique |
 | email           | string    | not null, indexed, unique |
 | password_digest | text      | not null                  |
 | session_token   | text      | not null, indexed, unique |
@@ -30,9 +30,10 @@
 | Column Name  | Data Type | Details                        |
 |--------------|-----------|--------------------------------|
 | id           | integer   | not null, primary key          |
-| title        | string    | not null
+| title        | string    | not null                       |
+| description  | text      | optional                       |
 | admin_id     | integer   | not null, indexed, foreign key |
-| active_state | boolean   | not null                       |
+| archived     | boolean   | not null                       |
 | created_at   | datetime  | not null                       |
 | updated_at   | datetime  | not null                       |
 
@@ -55,27 +56,35 @@
 | id          | integer   | not null, primary key          |
 | title       | string    | not null                       |
 | board_id    | integer   | not null, indexed, foreign key |
-| position    | integer   | not null, unique               |
+| prev_list_id| integer   | optional                       |
+| next_list_id| integer   | optional                       |
+| archived    | boolean   | not null              |
 | created_at  | datetime  | not null                       |
 | updated_at  | datetime  | not null                       |
 
 * A list belongs to a board
 * A list has many cards
+* A list tracks its position within a board through prev/next_list_id
 
 ## cards
 | Column Name | Data Type | Details                        |
 |-------------|-----------|--------------------------------|
 | id          | integer   | not null, primary key          |
 | title       | string    | not null                       |
+| description | text      | optional
 | list_id     | integer   | not null, indexed, foreign key |
-| position    | integer   | not null, unique               |
+| prev_card_id| integer   | optional                       |
+| next_card_id| integer   | optional                       |
+| due_date    | datetime  | optional                       |
+| archived    | boolean   | not null                       |
 | created_at  | datetime  | not null                       |
 | updated_at  | datetime  | not null                       |
 
 * A card belongs to a list
 * A card has many comments
 * A card has one due date
-* A card has many labels
+* A card has many labels 
+* A card tracks its position within a list through prev/next_list_id
 
 ## comments
 | Column Name | Data Type | Details                        |
@@ -89,17 +98,6 @@
 
 * A comment belongs to an author
 * A comment belongs to a card
-
-## due_dates
-| Column Name | Data Type | Details                        |
-|-------------|-----------|--------------------------------|
-| id          | integer   | not null, primary key          |
-| due_date    | datetime  | not null                       |
-| card_id     | integer   | not null, indexed, foreign key |
-| created_at  | datetime  | not null                       |
-| updated_at  | datetime  | not null                       |
-
-* A due date belongs to a card
 
 ## labels
 | Column Name | Data Type | Details                        |
