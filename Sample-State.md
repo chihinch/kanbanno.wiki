@@ -10,7 +10,7 @@
         title: 'Assist the Cook',
         description: 'The cook forgot to bake a cake for the duke's birthday!'
         member_ids: [2, 5],
-        activeState: true
+        archived: false
       }
     },
     lists: {
