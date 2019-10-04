@@ -14,7 +14,8 @@ The components are organized as follows:
 These routes are defined in App:
 
 * `/`
-  * `Splash`
+  * `Splash` if not logged in
+  * `Dashboard` if logged in
 * `/login`
   * `SessionForm`
 * `/signup`
