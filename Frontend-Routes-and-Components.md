@@ -15,22 +15,22 @@ These routes are defined in App:
 
 * `/`
   * `Splash` if not logged in
-  * `Dashboard` if logged in
+  * `BoardIndex` if logged in (same as `/boards`)
 * `/login`
   * `SessionForm`
 * `/signup`
   * `SessionForm`
-* `/:username/boards`
+* `/boards`
   * `BoardIndex`
     * `BoardIndexItem`
   * `BoardForm`
-* `/boards/:title`
+* `/boards/:boardId`
   * `ListIndex`
     * `ListIndexItem`
       * `CardList`
         * `CardListItem`
-          * `CardForm`
-  * `ListForm`
+      * `CardForm`
+    * `ListForm`
 * `/cards/:cardId`
   * `CardShow`
     * `CardForm`
