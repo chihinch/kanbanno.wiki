@@ -26,13 +26,9 @@ These routes are defined in App:
   * `BoardForm`
 * `/boards/:boardId`
   * `ListIndex`
-    * `ListIndexItem`
-      * `CardList`
-        * `CardListItem`
+    * `ListItem`
+      * `CardItem` (multiple)
+        * `CardShow`
+          * `CommentForm`       
       * `CardForm`
     * `ListForm`
-* `/cards/:cardId`
-  * `CardShow`
-    * `CardForm`
-    * `CommentForm`
-
