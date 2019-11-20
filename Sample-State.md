@@ -43,6 +43,7 @@
         prevCardId: null,
         nextCardId: null,
         title: 'Obtain flour',
+        description: 'There's a windmill nearby'
       },
       2: {
         id: 2,
@@ -50,6 +51,7 @@
         prevCardId: null,
         nextCardId: 3,
         title: 'Obtain egg',
+        description: 'There's a chicken farm across the river'
       },
     }
     comments: {
@@ -89,7 +91,8 @@
     }
   }
   ui: {
-    loading: true/false,
+    menu: null (or a specific menu)
+    modal: null (or a specific modal)
   },
   errors: {
     login: ['Invalid username or password'],
