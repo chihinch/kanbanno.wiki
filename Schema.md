@@ -98,7 +98,7 @@
 * A comment belongs to an author
 * A comment belongs to a card
 
-## labels
+## labels (TO BE IMPLEMENTED)
 | Column Name | Data Type | Details                        |
 |-------------|-----------|--------------------------------|
 | id          | integer   | not null, primary key          |
